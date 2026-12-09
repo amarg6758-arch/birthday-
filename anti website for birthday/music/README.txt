@@ -1,1 +1,0 @@
-Place your music files in this folder (for example: song-1.mp3, song-2.mp3, song-3.mp3) and list them in config.js under music.tracks if you want them bundled permanently for everyone who opens the site.
